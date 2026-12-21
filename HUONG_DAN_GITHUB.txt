@@ -1,0 +1,20 @@
+HUONG DAN NHANH TRIEN KHAI GITHUB PAGES
+=========================================
+Goi gom 3 tep chuan de tai len GitHub Pages:
+  1. index.html   - Toan bo ung dung Tu Vi & Mai Hoa (chay doc lap, khong can CDN)
+  2. README.md    - Tai lieu gioi thieu & huong dan
+  3. .nojekyll    - Tat trinh bien dich Jekyll cua GitHub Pages
+
+3 BUOC THUC HIEN:
+  Buoc 1: Tao Repository moi tren GitHub (che do Public), vi du: tuvi-maihoa
+  Buoc 2: Chon Add file -> Upload files -> keo tha 3 tep index.html, README.md, .nojekyll
+          (Luu y: tren Windows, tep .nojekyll la tep an dotfile — keo tha truc tiep sau khi giai nen)
+          -> bam Commit changes.
+  Buoc 3: Vao Settings -> Pages -> Branch chon "main" va "/ (root)" -> bam Save.
+          Cho ~1 phut roi mo: https://<ten-github>.github.io/tuvi-maihoa/
+
+LUU Y KHI DUNG NUT TAI FILE TRONG UNG DUNG:
+  - Khi da mo tren GitHub Pages (hoac mo file index.html truc tiep bang Chrome/Edge),
+    tat ca nut Tai file hoat dong binh thuong.
+  - Khi mo ben trong khung Preview (iframe) cua trinh duyet chat, iframe sandbox
+    co the chan tai file tu dong; hay dung nut "Xem / Sao chep ma" hoac giai nen goi ZIP nay.
